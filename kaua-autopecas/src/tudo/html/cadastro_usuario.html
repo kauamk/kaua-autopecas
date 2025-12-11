@@ -1,0 +1,62 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Cadastro de Cliente - Kaua Auto Peças</title>
+
+
+    <link rel="stylesheet" href="../css/cadastro-usuario.css">
+
+
+
+
+    <style>
+        @import url('https://fonts.googleapis.com/css2?family=Roboto:wght@400;700&display=swap');
+
+        :root {
+            --primary-color: #FF4500; /* OrangeRed - Destaque */
+            --secondary-color: #333333; /* Dark Gray - Texto */
+            --background-color: #1a1a1a; /* Very Dark Gray - Fundo */
+            --text-color: #f0f0f0; /* Light Gray - Texto Principal */
+            --card-background: #2c2c2c;
+        }
+
+
+    </style>
+</head>
+<body>
+<div class="form-container">
+    <h1>CADASTRO DE CLIENTE</h1>
+    <form id="formUsuario">
+        <div class="form-group">
+            <label for="nomeUsuario">Nome Completo</label>
+            <input type="text" id="nomeUsuario" name="nomeUsuario" placeholder="Seu nome completo" required>
+        </div>
+
+        <div class="form-group">
+            <label for="cpfUsuario">CPF</label>
+            <input type="text" id="cpfUsuario" name="cpfUsuario" placeholder="000.000.000-00" maxlength="14" required>
+        </div>
+
+        <div class="form-group">
+            <label for="dataNascimentoUsuario">Data de Nascimento</label>
+            <input type="date" id="dataNascimentoUsuario" name="dataNascimentoUsuario" required>
+        </div>
+
+        <div class="form-group">
+            <label for="emailUsuario">Email</label>
+            <input type="email" id="emailUsuario" name="emailUsuario" placeholder="seuemail@exemplo.com" required>
+        </div>
+
+        <div class="form-group">
+            <label for="telefoneUsuario">Telefone</label>
+            <input type="tel" id="telefoneUsuario" name="telefoneUsuario" placeholder="(99) 99999-9999" maxlength="15">
+        </div>
+
+        <button type="submit">CADASTRAR</button>
+    </form>
+    <a href="index.html" class="back-link">← Voltar para a Home</a>
+</div>
+</body>
+</html>

@@ -1,0 +1,73 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Cadastro de Produtos - Kaua Auto Peças</title>
+
+
+    <link rel="stylesheet" href="../css/styleproduto.css">
+
+
+
+    <style>
+        @import url('https://fonts.googleapis.com/css2?family=Roboto:wght@400;700&display=swap');
+
+        :root {
+            --primary-color: #FF4500; /* OrangeRed - Destaque */
+            --secondary-color: #333333; /* Dark Gray - Texto */
+            --background-color: #1a1a1a; /* Very Dark Gray - Fundo */
+            --text-color: #f0f0f0; /* Light Gray - Texto Principal */
+            --card-background: #2c2c2c;
+        }
+
+
+        .back-link:hover {
+            color: #e63900;
+        }
+    </style>
+</head>
+<body>
+<div class="form-container">
+    <h1>CADASTRO DE PRODUTOS</h1>
+    <form id="formProduto">
+        <div class="form-group">
+            <label for="nomeProduto">Nome da Peça</label>
+            <input type="text" id="nomeProduto" name="nomeProduto" placeholder="Ex: Filtro de Ar Esportivo" required>
+        </div>
+
+        <div class="form-group">
+            <label for="descricao">Descrição Detalhada</label>
+            <textarea id="descricao" name="descricao" rows="3" placeholder="Marca, modelo, compatibilidade..."></textarea>
+        </div>
+
+        <div class="form-group">
+            <label for="preco">Preço de Venda (R$)</label>
+            <input type="number" id="preco" name="preco" step="0.01" placeholder="0.00" required>
+        </div>
+
+        <div class="form-group">
+            <label for="estoque">Quantidade em Estoque</label>
+            <input type="number" id="estoque" name="estoque" min="0" required>
+        </div>
+
+        <div class="form-group">
+            <label for="categoria">Categoria</label>
+            <select id="categoria" name="categoria" required>
+                <option value="">Selecione</option>
+                <option value="oleos">Óleos e Lubrificantes</option>
+                <option value="filtros">Filtros</option>
+                <option value="freios">Freios</option>
+                <option value="suspensao">Suspensão</option>
+                <option value="eletrica">Elétrica</option>
+                <option value="acessorios">Acessórios</option>
+                <option value="outros">Outros</option>
+            </select>
+        </div>
+
+        <button type="submit">ADICIONAR AO ESTOQUE</button>
+    </form>
+    <a href="index.html" class="back-link">← Voltar para a Home</a>
+</div>
+</body>
+</html>
